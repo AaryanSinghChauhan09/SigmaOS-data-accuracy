@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-accuracy-maintenance
-description: Maintain SigmaOS-data-accuracy (system): data accuracy model.
+description: "Maintain SigmaOS-data-accuracy (system): data accuracy model."
 ---
 
 # SigmaOS-data-accuracy Maintenance & Parity Skill
