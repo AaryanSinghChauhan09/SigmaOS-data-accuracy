@@ -20,7 +20,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
-- **Provides:** `sigmaos-data-accuracy`
+- **Provides:** sigmaos-data-accuracy
 - **Depends on:** —
 
 ## What's next
