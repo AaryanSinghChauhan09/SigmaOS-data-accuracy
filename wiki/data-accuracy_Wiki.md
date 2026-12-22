@@ -4,7 +4,7 @@ data accuracy model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-accuracy`
 - **Maturity:** Implemented
 - **Language:** rust
 
