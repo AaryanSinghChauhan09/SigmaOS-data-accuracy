@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-data-accuracy` code, tests, manifests
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-data-accuracy" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
