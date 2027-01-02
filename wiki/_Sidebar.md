@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [data-accuracy_Wiki](data-accuracy_Wiki.md) — SigmaOS-data-accuracy Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-data-accuracy — Development Plan
 
 ## Fleet
 
