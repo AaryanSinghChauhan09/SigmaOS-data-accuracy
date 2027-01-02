@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-data-accuracy — CLI over the DataAccuracy entity store.
 //!
 //! Commands per entity (metric (AccuracyMetric)):
